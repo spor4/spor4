@@ -1,47 +1,51 @@
-# Hi, I'm Matthias 👋
+# Matthias Lamsfuss
 
-**📍 Munich | 🤖 AI agents & automation | 🏛️ Founder of [Koios](https://koios-lab.ai)**
+I build AI systems that small companies use in their daily work: agents, the infrastructure they run on, and the web and mobile apps around them. I run [Koios](https://koios-lab.ai) in Munich (Life is a pitch UG) and do some freelance work on agent infrastructure.
 
-I run **Koios**, an AI lab under Life is a pitch UG. We build agents, automations and production web/mobile apps for German startups and SMEs, and we ship our own products too.
+Almost all of it lives in private repos. The contribution graph is the honest part, and this page says what's behind it.
+
+## Koios Brain
+
+My main project since summer 2026. [Koios Brain](https://koios-lab.ai) is a company knowledge base that keeps itself current. The team reads and updates it from the Claude or ChatGPT they already use.
+
+- Each company gets a git repo of Markdown pages. Git is the source of truth, Postgres with pgvector is the search index.
+- A crew of Claude Code agents runs on a server I operate. They file incoming mail, meeting transcripts and CRM changes into the right page, ask the team about gaps, write digests and audit the pages for contradictions. When an agent isn't sure, it asks instead of guessing.
+- An MCP server with a login per team member lets Claude, Claude Code and ChatGPT read and write the brain.
+- Connectors keep it in sync with Attio and Notion.
+
+Smaller products run on top of it. Support answers customer mail and WhatsApp and leaves unsure answers for a person. Social plans and publishes posts. Studio makes on-brand images, carousels and short videos. Editor changes a client's website and publishes after a preview. Scout finds the right people at a company and drafts the CRM text.
+
+Five companies run on it today: a VC fund, a family office, a care provider, an aesthetic clinic and an edtech company. At the care provider, monthly posts went from about 3 to about 75 ([case study](https://www.koios-lab.ai/case-studies/care-provider)).
+
+## Client work
+
+| When | Project | What I built |
+|------|---------|--------------|
+| 2026 | Agent harness (freelance) | For an AI implementation agency in Cologne: a shared harness and reusable parts under their client projects, such as mail ingestion over Microsoft Graph, document parsing, a model gateway, validation and reconciliation steps. |
+| 2026 | Shopify translation | Glossary, translation memory and a nightly job for an online shop: about 8,600 products in six languages. [Case study](https://www.koios-lab.ai/case-studies/online-shop-languages) |
+| 2026 | [Ästhetik am Isartor](https://aesthetik-am-isartor.de) | WordPress to Next.js rebuild for a Munich clinic, with gift vouchers over Stripe, Doctolib booking, SEO and tracking. |
+| 2025– | [Elephant](https://www.elephantcompany.com) | An ICP research agent that scored 2,863 companies and pushed the qualified ones to HubSpot ([case study](https://www.koios-lab.ai/case-studies/icp-research-agent)), the bilingual marketing site (Next.js, Sanity) and a set of internal content tools. |
+| 2024– | [District VR](https://store.steampowered.com/app/2732650/District_VR/) | Backend for a VR club simulator on Steam: asset marketplace and audio streaming. Moving it from EC2 to Railway cut hosting from about $400 a month to almost nothing. |
+
+At Koios itself, an [accountant agent](https://www.koios-lab.ai/case-studies/accountant-agent) does my bookkeeping: invoices from four channels, German VAT rules, sevDesk and the bank feed. It only writes drafts, and I approve every booking. Clients get offers, contracts and approvals through the Koios Hub, which I also built.
+
+## Own products
+
+- [Klar](https://www.liveklar.com), an app for quitting cannabis on iOS and Android. I built, designed and marketed it alone. The website shows up in AI answer engines without any ad spend.
+- [Seitenwerk](https://seitenwerk.app), websites for tradespeople, sold by phone. Built with a partner: the site, lead research from Google Maps and the tools for our callers.
+- [blabladoc](https://blabladoc.de) turns German medical reports into plain language. Names are removed in the browser before the text goes anywhere. Running since 2023.
+- Judge Hoot, an AI owl that settles couple arguments. iOS, not released yet.
+
+## Tools I made for myself
+
+- A mail client that replaced Spark: TypeScript and Postgres behind a SwiftUI app, four accounts, 17,000 mails, full-text search in about 35 ms, and a small model that sorts mail by client.
+- A meeting recorder for macOS that captures system audio and mic, transcribes with speaker labels, and sends notes to my wiki and tasks to my calendar.
+- An English coach that corrects what I type to Claude and drills the mistakes I actually make.
 
 ## Stack
 
-**🤖 AI & Agents**<br>
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude_API-191919?logo=anthropic&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33) ![Whisper](https://img.shields.io/badge/Whisper-412991)
+Most days: TypeScript, Next.js, Python, Postgres (Supabase), Claude Code, the Claude API and MCP. React Native with Expo for apps, Swift for Mac tools, n8n where a client already runs it.
 
-**🌐 Web**<br>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white) ![Sanity](https://img.shields.io/badge/Sanity-F03E2F?logo=sanity&logoColor=white) ![next-intl](https://img.shields.io/badge/next--intl-0B0D0E)
+## Contact
 
-**📱 Mobile**<br>
-![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white) ![Skia](https://img.shields.io/badge/Skia-EF4444) ![Reanimated](https://img.shields.io/badge/Reanimated-6B52AE) ![RevenueCat](https://img.shields.io/badge/RevenueCat-F2545B)
-
-**🗄️ Backend & Data**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-
-**☁️ Cloud & Business**<br>
-![AWS S3](https://img.shields.io/badge/AWS_S3-232F3E) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?logo=railway&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?logo=hubspot&logoColor=white) ![PostHog](https://img.shields.io/badge/PostHog-1D4AFF?logo=posthog&logoColor=white) ![sevDesk](https://img.shields.io/badge/sevDesk-E30613)
-
-
-## Koios: Agency
-
-- 🏛️ **[Koios Hub](https://koios-lab.ai)**: client platform with per-client portals for offers + e-sign, contracts, wikis, moodboards and approval queues
-- 🧠 **[Company Brain](https://www.koios-lab.ai/toolkit/knowledge-base)**: agent-maintained knowledge bases per client, fed by an intake pipeline
-- 📒 **Accountant Agent**: German bookkeeping automation (OCR → VAT → sevDesk), grown into a full ops dashboard
-
-## Client Work
-
-- 🐘 **[Elephant](https://www.elephantcompany.com)**: bilingual marketing site (Next.js 16, Sanity) plus **Company Inspector**, an ICP research agent that scores and enriches B2B prospects and syncs to HubSpot
-- 🎧 **[District VR](https://store.steampowered.com/app/2732650/District_VR/)**: backend for a VR DJ/club simulator on Steam, including an asset marketplace and audio streaming. Moving it from EC2 to Railway took hosting from ~$400/mo to ~$0
-- 🏥 **[Ästhetik am Isartor](https://aesthetik-am-isartor.de)**: full rebuild and WordPress → Next.js migration for a Munich clinic
-
-## Own Products
-
-- 🌿 **[Klar](https://www.liveklar.com)**: cannabis-recovery iOS app ([App Store](https://apps.apple.com/de/app/klar-quit-weed-now/id6757316657)). Built, designed and marketed solo; the site ranks in AI answer engines with zero ad spend
-- 🦉 **Judge Hoot**: AI owl judge that settles couple fights. iOS app with Claude-powered verdicts and transparent Skia mascot animations
-- 🩺 **[blabladoc](https://blabladoc.de)**: turns German medical reports into plain language, with client-side anonymization for GDPR
-
-## Work With Me
-
-Need agents, automation or an app shipped? → **[koios-lab.ai](https://koios-lab.ai)** · [LinkedIn](https://www.linkedin.com/in/matthiaslamsfuss/) · hey@lifeisapitch.io
-
-<sub>Most of my work lives in private client repos. The contribution graph is the honest part.</sub>
+[koios-lab.ai](https://koios-lab.ai) · [LinkedIn](https://www.linkedin.com/in/matthiaslamsfuss/) · hey@lifeisapitch.io
