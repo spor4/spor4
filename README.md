@@ -10,23 +10,6 @@ I run **Koios**, an AI lab under Life is a pitch UG. We build agents, automation
 
 My main build since summer 2026. **[Koios Brain](https://koios-lab.ai)** is a company knowledge base that keeps itself current. Teams read and update it from the Claude or ChatGPT they already use. **Live for 5 companies**: a VC fund, a family office, a care provider, an aesthetic clinic and an edtech company.
 
-```
-   mail / transcripts / CRM / Notion
-                   |
-                   v
-   +-------------------------------+
-   |   Claude Code agent crew      |  files, asks, digests, audits
-   +---------------+---------------+
-                   |
-                   v
-   +-------------------------------+
-   |  git repo per company (pages) | --> Postgres + pgvector
-   +---------------+---------------+
-                   |  MCP
-                   v
-    Claude / Claude Code / ChatGPT
-```
-
 - 📚 **One git repo per company** as the source of truth, Postgres + pgvector as the search index
 - 🤖 **Agent crew** on Claude Code: files mail, meeting transcripts and CRM changes into the right page, asks the team about gaps, writes digests and audits for contradictions. Unsure means a question, never a guess
 - 🔌 **MCP connector** with a login per team member: Claude, Claude Code and ChatGPT read and write the brain
