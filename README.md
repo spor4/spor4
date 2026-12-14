@@ -34,11 +34,11 @@ My main build since summer 2026. **[Koios Brain](https://koios-lab.ai)** is a co
 
 The suite on top of the brain:
 
-- 💬 **Support**: answers customer mail and WhatsApp; unsure answers wait for a person
-- 📣 **Social**: plans, writes and publishes posts. At a care provider, posts went from ~3 to ~75 a month ([case study](https://www.koios-lab.ai/case-studies/care-provider))
-- 🎨 **Studio**: on-brand images, carousels and short videos
-- ✏️ **Editor**: changes a client's website and publishes after a preview
-- 🎯 **Scout**: finds the right people at a company and drafts the CRM text
+- 💬 **[Support](https://www.koios-lab.ai/agents/support)**: answers customer mail and WhatsApp; unsure answers wait for a person
+- 📣 **[Social](https://www.koios-lab.ai/agents/social-media)**: plans, writes and publishes posts. At a care provider, posts went from ~3 to ~75 a month ([case study](https://www.koios-lab.ai/case-studies/care-provider))
+- 🎨 **[Studio](https://www.koios-lab.ai/agents/studio)**: on-brand images, carousels and short videos
+- ✏️ **[Editor](https://www.koios-lab.ai/agents/website)**: changes a client's website and publishes after a preview
+- 🎯 **[Scout](https://www.koios-lab.ai/agents/outreach)**: finds the right people at a company and drafts the CRM text
 
 ## Stack
 
