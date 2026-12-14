@@ -81,7 +81,6 @@ The suite on top of the brain:
 
 - ✉️ **MailClient**: my own mail client (TypeScript, Postgres, SwiftUI) that replaced Spark. 4 accounts, 17k mails, full-text search in ~35 ms, a small model sorts mail by client
 - 🎙️ **Meeting Assistant**: macOS recorder for system audio + mic, transcripts with speaker labels, notes into my wiki and tasks onto my calendar
-- 🗣️ **English Coach**: corrects what I type to Claude and drills the mistakes I actually make
 
 ## Work With Me
 
